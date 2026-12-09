@@ -1,0 +1,6 @@
+,Minorista estable,Minorista no estable,PyME,Corporativo no financiero,Institucional y financiero
+Minorista estable,1.0,0.637,0.507,0.422,0.427
+Minorista no estable,0.637,1.0,0.56,0.549,0.431
+PyME,0.507,0.56,1.0,0.625,0.478
+Corporativo no financiero,0.422,0.549,0.625,1.0,0.467
+Institucional y financiero,0.427,0.431,0.478,0.467,1.0

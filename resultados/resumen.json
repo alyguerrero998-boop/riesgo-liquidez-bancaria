@@ -1,0 +1,289 @@
+{
+  "datos": {
+    "dias_habiles": 1043,
+    "ventanas_calibracion": 761,
+    "ventanas_prueba": 240,
+    "ventana_dias_habiles": 21,
+    "saldo_total_cierre": 161781.9,
+    "saldos_cierre": {
+      "Minorista estable": 55289.12,
+      "Minorista no estable": 35920.87,
+      "PyME": 24852.33,
+      "Corporativo no financiero": 34027.71,
+      "Institucional y financiero": 11691.87
+    }
+  },
+  "salidas_vs_basilea": [
+    {
+      "segmento": "Minorista estable",
+      "factor_basilea": 0.05,
+      "q99_calibracion": 0.034,
+      "q99_IC95_inf": 0.0211,
+      "q99_IC95_sup": 0.0391,
+      "maximo_2025": 0.0285,
+      "excedencias_2025": 0.0
+    },
+    {
+      "segmento": "Minorista no estable",
+      "factor_basilea": 0.1,
+      "q99_calibracion": 0.0603,
+      "q99_IC95_inf": 0.0344,
+      "q99_IC95_sup": 0.0665,
+      "maximo_2025": 0.0668,
+      "excedencias_2025": 0.0208
+    },
+    {
+      "segmento": "PyME",
+      "factor_basilea": 0.1,
+      "q99_calibracion": 0.1256,
+      "q99_IC95_inf": 0.0716,
+      "q99_IC95_sup": 0.132,
+      "maximo_2025": 0.1845,
+      "excedencias_2025": 0.0625
+    },
+    {
+      "segmento": "Corporativo no financiero",
+      "factor_basilea": 0.4,
+      "q99_calibracion": 0.2234,
+      "q99_IC95_inf": 0.1623,
+      "q99_IC95_sup": 0.2422,
+      "maximo_2025": 0.2771,
+      "excedencias_2025": 0.0292
+    },
+    {
+      "segmento": "Institucional y financiero",
+      "factor_basilea": 1.0,
+      "q99_calibracion": 0.7507,
+      "q99_IC95_inf": 0.2752,
+      "q99_IC95_sup": 0.7735,
+      "maximo_2025": 0.6236,
+      "excedencias_2025": 0.0
+    }
+  ],
+  "basilea": {
+    "salidas": 34144.73,
+    "entradas": 6000,
+    "nco": 28144.730000000003,
+    "hqla_ajustado": 31725.0,
+    "hqla_nominal": 33000.0,
+    "lcr": 1.1272092501864468
+  },
+  "simulacion": {
+    "n_sim": 200000,
+    "prob_lcr_menor_100": 0.0,
+    "lcr_mediana": 127.38450057394104,
+    "lcr_p1": 3.057167658493393,
+    "lcr_p5": 7.21160944457709,
+    "nco_media": 884.5798756260511,
+    "nco_var99": 10524.290716594525,
+    "nco_es99": 13283.793820440713,
+    "nco_var999": 16462.074271021826,
+    "brecha_media_si_hay": 0.0,
+    "salidas_var99": 16524.290716594525,
+    "suma_comonotona_q99": 23544.75490089814,
+    "hqla_liquidacion_media": 32556.990077271064,
+    "hqla_liquidacion_p1": 32153.181873697868
+  },
+  "validacion": {
+    "q99_ratio_total_simulado": 0.09064110671326604,
+    "excedencias_2025_total": 0.06666666666666667,
+    "maximo_ratio_total_2025": 0.15095400944482085,
+    "q95_ratio_total_simulado": 0.05841268314420203,
+    "excedencias_2025_total_q95": 0.09166666666666666
+  },
+  "sensibilidad": [
+    {
+      "mezcla_correlacion": 0.0,
+      "gamma_descuento": 0.35,
+      "prob_lcr_menor_100": 0.0,
+      "lcr_p1": 3.012,
+      "nco_var99": 10680.3806,
+      "nco_es99": 13353.2978
+    },
+    {
+      "mezcla_correlacion": 0.0,
+      "gamma_descuento": 0.7,
+      "prob_lcr_menor_100": 0.0,
+      "lcr_p1": 2.9159,
+      "nco_var99": 10680.3806,
+      "nco_es99": 13353.2978
+    },
+    {
+      "mezcla_correlacion": 0.25,
+      "gamma_descuento": 0.35,
+      "prob_lcr_menor_100": 0.0,
+      "lcr_p1": 2.6161,
+      "nco_var99": 12299.3163,
+      "nco_es99": 14963.4246
+    },
+    {
+      "mezcla_correlacion": 0.25,
+      "gamma_descuento": 0.7,
+      "prob_lcr_menor_100": 0.0,
+      "lcr_p1": 2.5353,
+      "nco_var99": 12299.3163,
+      "nco_es99": 14963.4246
+    },
+    {
+      "mezcla_correlacion": 0.5,
+      "gamma_descuento": 0.35,
+      "prob_lcr_menor_100": 0.0,
+      "lcr_p1": 2.2691,
+      "nco_var99": 14171.8722,
+      "nco_es99": 16451.5624
+    },
+    {
+      "mezcla_correlacion": 0.5,
+      "gamma_descuento": 0.7,
+      "prob_lcr_menor_100": 0.0,
+      "lcr_p1": 2.1939,
+      "nco_var99": 14171.8722,
+      "nco_es99": 16451.5624
+    }
+  ],
+  "estres_inverso": [
+    {
+      "multiplicador": 1.0,
+      "prob_lcr_menor_100": 0.0,
+      "lcr_p1": 3.0376,
+      "nco_var99": 10582.3696
+    },
+    {
+      "multiplicador": 1.5,
+      "prob_lcr_menor_100": 0.0,
+      "lcr_p1": 1.7532,
+      "nco_var99": 18340.5471
+    },
+    {
+      "multiplicador": 2.0,
+      "prob_lcr_menor_100": 0.0017,
+      "lcr_p1": 1.2972,
+      "nco_var99": 24790.9188
+    },
+    {
+      "multiplicador": 2.5,
+      "prob_lcr_menor_100": 0.0083,
+      "lcr_p1": 1.0367,
+      "nco_var99": 31013.7463
+    },
+    {
+      "multiplicador": 3.0,
+      "prob_lcr_menor_100": 0.0196,
+      "lcr_p1": 0.8643,
+      "nco_var99": 37212.1386
+    },
+    {
+      "multiplicador": 4.0,
+      "prob_lcr_menor_100": 0.0486,
+      "lcr_p1": 0.6486,
+      "nco_var99": 49630.605
+    },
+    {
+      "multiplicador": 5.0,
+      "prob_lcr_menor_100": 0.0762,
+      "lcr_p1": 0.5427,
+      "nco_var99": 59261.7545
+    }
+  ],
+  "estres_inverso_m1pct": 2.75,
+  "colchon": [
+    {
+      "multiplicador": 1.0,
+      "alfa": 0.05,
+      "factor_k": 0.1387,
+      "colchon_mdp": 4575.955,
+      "dif_vs_actual_mdp": -28424.045,
+      "costo_anual_mdp": 137.2786,
+      "dif_costo_vs_actual_mdp": -852.7214
+    },
+    {
+      "multiplicador": 1.0,
+      "alfa": 0.01,
+      "factor_k": 0.3271,
+      "colchon_mdp": 10794.305,
+      "dif_vs_actual_mdp": -22205.695,
+      "costo_anual_mdp": 323.8291,
+      "dif_costo_vs_actual_mdp": -666.1709
+    },
+    {
+      "multiplicador": 1.0,
+      "alfa": 0.001,
+      "factor_k": 0.5151,
+      "colchon_mdp": 16996.768,
+      "dif_vs_actual_mdp": -16003.232,
+      "costo_anual_mdp": 509.903,
+      "dif_costo_vs_actual_mdp": -480.097
+    },
+    {
+      "multiplicador": 2.0,
+      "alfa": 0.05,
+      "factor_k": 0.437,
+      "colchon_mdp": 14421.1103,
+      "dif_vs_actual_mdp": -18578.8897,
+      "costo_anual_mdp": 432.6333,
+      "dif_costo_vs_actual_mdp": -557.3667
+    },
+    {
+      "multiplicador": 2.0,
+      "alfa": 0.01,
+      "factor_k": 0.7708,
+      "colchon_mdp": 25436.1699,
+      "dif_vs_actual_mdp": -7563.8301,
+      "costo_anual_mdp": 763.0851,
+      "dif_costo_vs_actual_mdp": -226.9149
+    },
+    {
+      "multiplicador": 2.0,
+      "alfa": 0.001,
+      "factor_k": 1.0535,
+      "colchon_mdp": 34766.9157,
+      "dif_vs_actual_mdp": 1766.9157,
+      "costo_anual_mdp": 1043.0075,
+      "dif_costo_vs_actual_mdp": 53.0075
+    },
+    {
+      "multiplicador": 3.0,
+      "alfa": 0.05,
+      "factor_k": 0.7112,
+      "colchon_mdp": 23470.0767,
+      "dif_vs_actual_mdp": -9529.9233,
+      "costo_anual_mdp": 704.1023,
+      "dif_costo_vs_actual_mdp": -285.8977
+    },
+    {
+      "multiplicador": 3.0,
+      "alfa": 0.01,
+      "factor_k": 1.1626,
+      "colchon_mdp": 38365.2846,
+      "dif_vs_actual_mdp": 5365.2846,
+      "costo_anual_mdp": 1150.9585,
+      "dif_costo_vs_actual_mdp": 160.9585
+    },
+    {
+      "multiplicador": 3.0,
+      "alfa": 0.001,
+      "factor_k": 1.5209,
+      "colchon_mdp": 50188.8363,
+      "dif_vs_actual_mdp": 17188.8363,
+      "costo_anual_mdp": 1505.6651,
+      "dif_costo_vs_actual_mdp": 515.6651
+    }
+  ],
+  "colchon_basilea": {
+    "factor_k": 0.8871467297084319,
+    "colchon_mdp": 29275.842080378254,
+    "costo_anual_mdp": 878.2752624113475
+  },
+  "colchon_actual": {
+    "mdp": 33000.0,
+    "costo_anual_mdp": 990.0
+  },
+  "supuestos": {
+    "gamma_estres": 0.35,
+    "tope_descuento": 0.6,
+    "diferencial_acarreo": 0.03,
+    "entradas_mdp": 6000,
+    "tope_entradas": 0.75
+  },
+  "correlacion_media": 0.5104162416143379
+}

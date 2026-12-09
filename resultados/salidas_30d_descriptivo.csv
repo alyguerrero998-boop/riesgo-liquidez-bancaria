@@ -1,0 +1,6 @@
+,media,p50,p95,p99,maximo,prop_con_salida
+Minorista estable,0.0031,0.0,0.0207,0.034,0.042,0.293
+Minorista no estable,0.0061,0.0,0.0375,0.0603,0.0712,0.3417
+PyME,0.0146,0.0,0.0716,0.1256,0.1373,0.3601
+Corporativo no financiero,0.027,0.0,0.1651,0.2234,0.2531,0.3824
+Institucional y financiero,0.072,0.0067,0.342,0.7507,0.7828,0.5269

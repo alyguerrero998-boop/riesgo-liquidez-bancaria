@@ -1,0 +1,6 @@
+segmento,factor_basilea,q99_calibracion,q99_IC95_inf,q99_IC95_sup,maximo_2025,excedencias_2025
+Minorista estable,0.05,0.034,0.0211,0.0391,0.0285,0.0
+Minorista no estable,0.1,0.0603,0.0344,0.0665,0.0668,0.0208
+PyME,0.1,0.1256,0.0716,0.132,0.1845,0.0625
+Corporativo no financiero,0.4,0.2234,0.1623,0.2422,0.2771,0.0292
+Institucional y financiero,1.0,0.7507,0.2752,0.7735,0.6236,0.0
