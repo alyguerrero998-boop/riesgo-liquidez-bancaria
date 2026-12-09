@@ -54,7 +54,7 @@ riesgo-liquidez-bancaria/
 ## Requisitos
 
 - Python 3.10 o superior.
-- Librerías: ver `requirements.txt` (numpy, pandas, scipy, scikit-learn y matplotlib; scikit-learn no se usa en este proyecto pero se mantiene por consistencia con el resto del portafolio).
+- Librerías: ver `requirements.txt` (numpy, pandas, scipy y matplotlib).
 - Probado con Python 3.12, numpy 2.5, pandas 3.0, scipy 1.18 y matplotlib 3.11.
 - No se necesita conexión a internet ni cuentas externas.
 
