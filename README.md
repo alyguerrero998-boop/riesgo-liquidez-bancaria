@@ -31,7 +31,7 @@ La validación con 2025 muestra que un modelo calibrado con tres episodios de es
 
 ## Documentación teórica
 
-El fundamento (por qué, para qué y cómo) está en un documento PDF que le mandé por correo
+El fundamento (por qué, para qué y cómo) está en [`docs/Trabajo_del_Proyecto_2_Riesgo_de_liquidez_bancaria.pdf`](docs/Trabajo_del_Proyecto_2_Riesgo_de_liquidez_bancaria.pdf). La misma versión en Word está en `docs/Trabajo_del_Proyecto_2_Riesgo_de_liquidez_bancaria.docx`.
 
 ## Estructura del repositorio
 
@@ -43,8 +43,8 @@ riesgo-liquidez-bancaria/
 │   ├── saldos_diarios.csv             saldos diarios por segmento (millones de MXN)
 │   └── supuestos_simulacion.json      parámetros del simulador, activos líquidos y factores
 ├── docs/
-│   ├── documento_teorico.pdf
-│   └── documento_teorico.docx
+│   ├── Trabajo_del_Proyecto_2_Riesgo_de_liquidez_bancaria.pdf
+│   └── Trabajo_del_Proyecto_2_Riesgo_de_liquidez_bancaria.docx
 ├── src/
 │   ├── generar_datos.py               genera la base (semilla fija)
 │   └── analisis.py                    salidas, cópula, simulación, validación, colchón
