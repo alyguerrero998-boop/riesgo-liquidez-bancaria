@@ -31,7 +31,7 @@ La validación con 2025 muestra que un modelo calibrado con tres episodios de es
 
 ## Documentación teórica
 
-El fundamento (por qué, para qué y cómo) está en [`docs/documento_teorico.pdf`](docs/documento_teorico.pdf). La misma versión en Word está en `docs/documento_teorico.docx`.
+El fundamento (por qué, para qué y cómo) está en un documento PDF que le mandé por correo
 
 ## Estructura del repositorio
 
